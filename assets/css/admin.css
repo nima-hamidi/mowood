@@ -1,0 +1,66 @@
+/* ═══ Novel Admin Styles ═══ */
+.novel-admin-wrap{padding:20px;max-width:1200px;font-family:'IRANSansX',Tahoma,sans-serif;direction:rtl}
+.novel-admin-card{background:#fff;border:1px solid #ccd0d4;border-radius:8px;padding:20px;margin-bottom:20px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.novel-admin-title{font-size:20px;font-weight:600;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid #eee}
+.novel-admin-tabs{display:flex;gap:0;border-bottom:2px solid #eee;margin-bottom:20px}
+.novel-admin-tab{padding:10px 20px;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-2px;font-weight:500;background:none;border-top:none;border-left:none;border-right:none;font-family:inherit;font-size:14px;color:#666;transition:all 200ms}
+.novel-admin-tab.active{border-bottom-color:#007aff;color:#007aff}
+.novel-admin-tab:hover{color:#007aff}
+
+/* Forms */
+.novel-admin-field{margin-bottom:16px}
+.novel-admin-field label{display:block;margin-bottom:4px;font-weight:500;font-size:14px}
+.novel-admin-field input[type=text],.novel-admin-field input[type=number],.novel-admin-field input[type=url],.novel-admin-field input[type=email],.novel-admin-field textarea,.novel-admin-field select{width:100%;max-width:500px;padding:8px 12px;border:1px solid #ccd0d4;border-radius:6px;font-family:inherit;font-size:14px}
+.novel-admin-field input:focus,.novel-admin-field textarea:focus,.novel-admin-field select:focus{border-color:#007aff;outline:none;box-shadow:0 0 0 2px rgba(0,122,255,.15)}
+.novel-admin-field .description{color:#666;font-size:13px;margin-top:4px}
+.novel-admin-toggle{position:relative;display:inline-block;width:48px;height:26px}
+.novel-admin-toggle input{opacity:0;width:0;height:0}
+.novel-admin-toggle .slider{position:absolute;inset:0;background:#ccc;border-radius:13px;cursor:pointer;transition:background 200ms}
+.novel-admin-toggle .slider::before{content:'';position:absolute;width:20px;height:20px;background:#fff;border-radius:50%;top:3px;right:3px;transition:transform 200ms;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.novel-admin-toggle input:checked+.slider{background:#007aff}
+.novel-admin-toggle input:checked+.slider::before{transform:translateX(-22px)}
+
+/* Modules Grid */
+.novel-module-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.novel-module-card{border:1px solid #ddd;border-radius:8px;padding:16px;transition:border-color 200ms}
+.novel-module-card.active{border-color:#007aff;background:rgba(0,122,255,.02)}
+.novel-module-card.disabled{opacity:.6}
+.novel-module-card h4{display:flex;justify-content:space-between;align-items:center;margin:0 0 8px}
+.novel-module-desc{font-size:13px;color:#666;margin-bottom:8px}
+.novel-module-deps{font-size:12px;color:#999}
+
+/* Sortable */
+.novel-sortable-list{list-style:none;padding:0;margin:0}
+.novel-sortable-item{padding:10px 16px;background:#f9f9f9;border:1px solid #ddd;margin-bottom:4px;cursor:grab;display:flex;justify-content:space-between;align-items:center;border-radius:6px;transition:box-shadow 200ms}
+.novel-sortable-item:active{cursor:grabbing;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.novel-sortable-item .handle{color:#999;margin-left:8px;cursor:grab}
+.novel-sortable-item label{display:flex;align-items:center;gap:8px;cursor:pointer}
+.ui-sortable-helper{box-shadow:0 4px 12px rgba(0,0,0,.2);background:#fff}
+.ui-sortable-placeholder{visibility:visible!important;background:#e8f0fe;border:2px dashed #007aff;border-radius:6px}
+
+/* Status Badges */
+.novel-status-badge{padding:2px 8px;border-radius:12px;font-size:12px;display:inline-block}
+.novel-status-pending{background:#fff3cd;color:#856404}
+.novel-status-approved,.novel-status-completed{background:#d4edda;color:#155724}
+.novel-status-rejected,.novel-status-cancelled{background:#f8d7da;color:#721c24}
+.novel-status-processing{background:#cce5ff;color:#004085}
+
+/* Admin Stats */
+.novel-admin-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-bottom:24px}
+.novel-admin-stat-card{background:#fff;border-radius:8px;padding:16px;border-right:4px solid #007aff;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.novel-admin-stat-card.green{border-right-color:#34c759}
+.novel-admin-stat-card.orange{border-right-color:#ff9500}
+.novel-admin-stat-card.red{border-right-color:#ff3b30}
+.novel-admin-stat-card.purple{border-right-color:#af52de}
+.novel-admin-stat-number{font-size:28px;font-weight:700;color:#1a1a2e}
+.novel-admin-stat-label{font-size:13px;color:#666;margin-top:4px}
+
+/* Banner Preview */
+.novel-banner-preview{padding:12px 16px;border-radius:6px;margin-top:8px;font-size:14px;text-align:center}
+.novel-banner-preview.info{background:#cce5ff;color:#004085}
+.novel-banner-preview.warning{background:#fff3cd;color:#856404}
+.novel-banner-preview.danger{background:#f8d7da;color:#721c24}
+.novel-banner-preview.success{background:#d4edda;color:#155724}
+
+/* Responsive */
+@media(max-width:782px){.novel-admin-wrap{padding:10px}.novel-module-grid{grid-template-columns:1fr}.novel-admin-stats{grid-template-columns:repeat(2,1fr)}}
